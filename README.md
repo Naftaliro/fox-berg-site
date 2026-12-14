@@ -1,7 +1,7 @@
 # fox-berg.com
 
-the for-sale page for fox-berg.com. same catppuccin windows as [3hz.dev](https://3hz.dev),
-[mitchellberg.org](https://mitchellberg.org) and [naftaliro.dev](https://naftaliro.dev).
+the for-sale page for fox-berg.com. same catppuccin windows as [3hz.dev](https://3hz.dev) and
+[mitchellberg.org](https://mitchellberg.org).
 plain html, css and js, no build step.
 
 | file | what it is |
